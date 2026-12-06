@@ -1,5 +1,5 @@
 metric,lower_limit,upper_limit,outlier_count
-temperature_2m,-4.89,14.01,7
-pm2_5,-6.65,28.15,40
-pm10,-8.48,38.93,40
-european_aqi,0.0,64.0,1
+temperature_2m,-7.01,13.29,0
+pm2_5,-8.3,29.3,34
+pm10,-10.45,40.35,33
+european_aqi,-4.38,68.62,2
